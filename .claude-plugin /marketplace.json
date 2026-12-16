@@ -1,0 +1,21 @@
+{
+  "name": "pabitra-skills",
+  "description": "Personal marketplace for Claude Code skills",
+  "owner": {
+    "name": "Pabitra Ranjan Hota"
+  },
+  "plugins": [
+    {
+      "name": "security-audit",
+      "description": "Multi-phase security audit skill from Cloudflare. Follows the upstream repo.",
+      "category": "security",
+      "strict": false,
+      "source": {
+        "source": "git-subdir",
+        "url": "cloudflare/security-audit-skill",
+        "path": "skills/security-audit"
+      },
+      "skills": ["./"]
+    }
+  ]
+}
