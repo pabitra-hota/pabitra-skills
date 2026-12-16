@@ -7,7 +7,7 @@ Cloudflare repo, so a new commit there reaches you on the next update.
 
 ## Install
 
-    /plugin marketplace add YOUR-GITHUB-USERNAME/pabitra-skills
+    /plugin marketplace add pabitra-hota/pabitra-skills
     /plugin install security-audit@pabitra-skills
 
 ## Auto-update
@@ -17,7 +17,7 @@ Add this to ~/.claude/settings.json:
     {
       "extraKnownMarketplaces": {
         "pabitra-skills": {
-          "source": { "source": "github", "repo": "YOUR-GITHUB-USERNAME/pabitra-skills" },
+          "source": { "source": "github", "repo": "pabitra-hota/pabitra-skills" },
           "autoUpdate": true
         }
       }
