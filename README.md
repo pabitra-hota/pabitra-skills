@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/banner.svg" alt="pabitra-skills: Claude Code marketplace for security audits" width="100%"></p>
+<p align="center"><img src="docs/banner.svg" alt="Punched card for pabitra-skills: Claude Code marketplace for security audits" width="640"></p>
 
 A Claude Code marketplace with one plugin, `security-audit`. It points to [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) (folder `skills/security-audit`). No files are copied here: Claude Code fetches the folder from Cloudflare's repo, so a new commit there reaches you on the next update.
 
